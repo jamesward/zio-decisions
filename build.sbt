@@ -12,7 +12,7 @@ scalacOptions ++= Seq(
   // "-Xfatal-warnings", // not sure where it went
 )
 
-val zioVersion = "2.1.27"
+val zioVersion = "2.1.28"
 
 val zioSchemaVersion = "1.9.2"
 
@@ -68,4 +68,4 @@ ThisBuild / versionScheme := Some("semver-spec")
 // SkillsJars: extract agent Skills with `./sbta extractSkillsJars`
 skillsJarsOutputDir := Some(file(".kiro/skills"))
 
-libraryDependencies += "com.jamesward" % "skills" % "0.0.32" % Skills
+libraryDependencies += "com.jamesward" % "skills" % "0.0.33" % Skills
