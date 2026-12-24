@@ -15,6 +15,4 @@ dist
 /.settings
 /.bsp/
 
-# Agent Skills extracted by the build
-/.kiro/skills/
 .env
